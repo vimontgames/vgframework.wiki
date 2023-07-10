@@ -1,1 +1,3 @@
-Welcome to the vgframework wiki!
+Welcome to the vgframework wiki
+
+[Coding Guidelines](Coding-guidelines)
